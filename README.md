@@ -8,3 +8,5 @@ A demo website for a fictional coaching institute in Noida, built step by step w
 - Fonts: Inter and Inter Display (SIL Open Font License), self-hosted in `assets/fonts`.
 
 More projects: https://ambujsharma.com
+
+YouTube tutorials (Hindi + English): https://www.youtube.com/@ambujsharma7642
